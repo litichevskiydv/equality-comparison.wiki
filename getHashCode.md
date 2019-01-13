@@ -1,4 +1,4 @@
-## getHashCode(operand) : <code>number</code>
+## getHashCode(operand, options) : <code>number</code>
 
 Method calculates object hashcode.
 
