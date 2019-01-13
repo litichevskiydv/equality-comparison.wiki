@@ -1,4 +1,4 @@
-## equals(first, second) : <code>boolean</code>
+## equals(first, second, options) : <code>boolean</code>
 
 Method checks two objects equality.
 
